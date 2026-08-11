@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bro"
+  short_description: "Repeat the last reply in Simplified English"
+  default_prompt: "Use $bro to repeat your last reply in ASD-STE100 Simplified Technical English."
