@@ -1,6 +1,6 @@
 ---
 name: bro
-description: Repeat the immediately preceding assistant response in ASD-STE100 Simplified Technical English (STE). Use when the user invokes /bro or $bro, or asks to restate the last reply in ASD-STE100 or STE.
+description: Repeat the immediately preceding assistant response in ASD-STE100 Simplified Technical English (STE). Use when the user invokes $bro or asks to restate the last reply in ASD-STE100 or STE.
 ---
 
 # Repeat in STE
